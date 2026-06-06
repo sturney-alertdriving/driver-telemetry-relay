@@ -1,0 +1,17 @@
+{
+  "name": "driver-telemetry-realtime-relay",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WebSocket relay for the phone logger and city block scoreboard dashboard.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.3",
+    "ws": "^8.16.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
